@@ -1,4 +1,4 @@
-# Hi there, I'm Damian Ryszka 👋
+# Hi there, I'm Damian👋
 
 ### Aspiring IT Support & Cybersecurity Specialist | Career Changer | Hands-on Learner
 
