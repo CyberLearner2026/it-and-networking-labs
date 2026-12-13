@@ -28,5 +28,5 @@ I am currently transitioning into the IT and Cybersecurity industry through a st
 ---
 
 ### 📫 Connect With Me
-- **LinkedIn:** [linkedin.com/in/damian](https://www.linkedin.com/in/damian-ryszka) *(zaktualizuj ten link po założeniu konta)*
+- **LinkedIn:** [linkedin.com/in/damian](https://www.linkedin.com/in/damian-ryszka) 
 - **Location:** United Kingdom (Open to Remote & Hybrid roles)
